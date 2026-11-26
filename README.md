@@ -46,4 +46,46 @@ Users require appropriate access to the relevant NHS England analytical environm
 
 ## Running the model
 
-The model is designed to run in the NHS England Dat
+The model is designed to run in the NHS England Databricks environment.
+
+To run the model:
+
+1. Clone or import this repository into Databricks.
+2. Open the staging projections notebook.
+3. Confirm that the required source datasets are available.
+4. Review the projection parameters and scenario assumptions.
+5. Run the notebook cells in order.
+6. Review the QA checks before using the resulting projections.
+
+## Outputs
+
+The model produces projected cancer diagnoses by dimensions including:
+
+- financial year;
+- tumour group;
+- stage at diagnosis; and
+- projection scenario.
+
+Model outputs are not stored in this repository.
+
+## Quality assurance
+
+The model includes QA checks to identify issues such as missing values, invalid projected values and inconsistencies in the projection outputs.
+
+All QA checks should pass before model outputs are used.
+
+## Limitations
+
+The projections depend on the quality of the underlying data and the assumptions used to project future incidence, early diagnosis and diagnoses by stage.
+
+Results should therefore be interpreted as scenario-based projections and considered alongside the assumptions used to generate them.
+
+## Contributing
+
+Changes to the model should be made through a separate Git branch and reviewed through a pull request before being merged into the main version.
+
+## Contact
+
+The Staging Projections Model is maintained by the NHS England Cancer Analysis and Insights Team (CAIT).
+
+Questions or issues relating to the model can be raised through this GitHub repository.
