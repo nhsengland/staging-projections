@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it using the metadata below."
+title: "Staging Projections Model"
+type: software
+authors:
+  - family-names: "Brindle"
+    given-names: "Richard Michael"
+    affiliation: "NHS England"
+repository-code: "https://github.com/nhsengland/staging-projections"
+license: "MIT"
